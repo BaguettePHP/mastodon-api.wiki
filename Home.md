@@ -1,8 +1,12 @@
 # Mastodon PHP Wiki
 
+## English
+
+*(TBD)*
+
 -----
 
-## ja
+## Japanese
 
 ### Architecture
 
