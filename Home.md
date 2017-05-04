@@ -10,4 +10,5 @@
 
 ### Architecture
 
-* [Requester](ja-requester)
+* [`Mastodon` class](ja-Mastodon-class)
+* [`Requester` class](ja-Requester-class)
