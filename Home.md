@@ -10,7 +10,7 @@
 
 ### Architecture
 
-* [パッケージ依存](ja-dependency)
+* [パッケージの依存関係](ja-dependency)
 * [`Mastodon` class](ja-Mastodon-class)
 * [`Client` class](ja-Client-class)
 * [`Requester` class](ja-Requester-class)
