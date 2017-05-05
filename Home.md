@@ -1,4 +1,4 @@
-# Mastodon PHP Wiki
+# Mastodon PHP Client/SDK Wiki
 
 ## English
 
