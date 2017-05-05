@@ -1,6 +1,6 @@
 # Mastodon class
 
-なんでもできるクラス(神)
+なんでもできるクラス([神](https://en.wikipedia.org/wiki/God_object))
 
 ## Mastodonクラスは何か
 
