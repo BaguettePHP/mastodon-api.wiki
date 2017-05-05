@@ -38,4 +38,6 @@ class Requester
 }
 ```
 
+[`Mastodon\Client $client`](ja-Client-class)はGuzzle6の引数をそのまま受け付けるので、HTTPリクエストの構築方法を学ぶには[Request Options — Guzzle Documentation](http://docs.guzzlephp.org/en/latest/request-options.html)を読む必要があります。
+
 さっき気付いたんですけど、全部のメソッドに`Client $client, SessionStorage $session`って書くのもそれはそれでめんどくさいので、コンストラクタに分けて、手続きはやっぱり`static`にしなくてもいいですね。どーしようかな。
