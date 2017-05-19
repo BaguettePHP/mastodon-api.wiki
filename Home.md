@@ -8,6 +8,10 @@
 
 ## Japanese
 
+### Information
+
+* [デバッグ](ja-Debugging)
+
 ### Architecture
 
 * [パッケージの依存関係](ja-dependency)
