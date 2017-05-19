@@ -28,3 +28,4 @@ VarDumper::setHandler(call_user_func(function () {
 
 ### 表示サンプル
 
+![](https://github.com/BaguettePHP/mastodon-api/blob/master/docs/picture/preview_vardumper_caster_entity.png)
